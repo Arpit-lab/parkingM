@@ -1,7 +1,7 @@
 <?php
 include('../config/function.php');
 if (!isset($_SESSION['id'])) {
-  header("Location:../loginform.php");
+  header("Location:../index.php");
     exit();
   }
 include('include/header.php');

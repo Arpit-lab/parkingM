@@ -15,23 +15,23 @@ if(isset($_SESSION['auth']))
             if(mysqli_num_rows($result) == 0)
             {
                 logoutSession();
-                redirect('../loginform.php','Acess Denied');
+                redirect('../index.php','Acess Denied');
             }
             else{
                 $row = mysqli_fetch_array($result,MYSQLI_ASSOC);
                 if($row['role'] != 'admin'){
                 logoutSession();
-                redirect('../loginform.php','Acess Denied');
+                redirect('../index.php','Acess Denied');
                 } 
             }
         }else
         {
             logoutSession();
-            redirect('../loginform.php','Something Went Wrong');
+            redirect('../index.php','Something Went Wrong');
         }
     }
 }else{
-    redirect('../loginform.php','Login to continue....');
+    redirect('../index.php','Login to continue....');
 }
 
 ?>

@@ -21,16 +21,16 @@ if(isset($_POST['signup']))
         $result = mysqli_query($conn, $sql);
         if($result)
         {
-            redirect('loginform.php','Signed Up Successfully. Please log in.');
+            redirect('index.php','Signed Up Successfully. Please log in.');
         }
         else
         {
-            redirect('loginform.php','Something went wrong');
+            redirect('index.php','Something went wrong');
         }
     }
     else
     {
-        redirect('loginform.php','All fields are mandatory');
+        redirect('index.php','All fields are mandatory');
     }
 }
 ?>

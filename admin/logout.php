@@ -5,7 +5,7 @@ require '../config/function.php';
 if(isset($_SESSION['auth']))
 {
     logoutSession();
-    redirect('loginform.php','Logged Out Successfully');
+    redirect('../index.php','Logged Out Successfully');
 }
 
 ?>

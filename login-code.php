@@ -41,16 +41,16 @@ if(isset($_POST['login']))
             }
             else
             {
-                redirect('loginform.php','Invalid Email ID or Password');
+                redirect('index.php','Invalid Email ID or Password');
             }
         }
         else
         {
-            redirect('loginform.php','Something went wrong');
+            redirect('index.php','Something went wrong');
         }
     }else
     {
-        redirect('loginform.php','All fields are mandetory');
+        redirect('index.php','All fields are mandetory');
     }
 
 

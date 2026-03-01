@@ -136,7 +136,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['deleteAccount'])) {
         session_destroy();
         echo "<script>alert('Account deleted successfully.');</script>";
         // Redirect to login page after account deletion
-        echo "<script>window.location.replace('../loginform.php');</script>";
+        echo "<script>window.location.replace('../index.php');</script>";
         exit();
     } else {
         echo "<script>alert('Failed to delete account.');</script>";
